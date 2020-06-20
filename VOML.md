@@ -49,11 +49,11 @@ You can define a value object as holding another type of value object.
 set SetOfIntegers[AnIntegerVO]
 ```
 
-## Additional arbitrary properties
+## Additional arbitrary configuration
 
-A value object definition can be marked up as having additional properties. These are simple key/value pairs separated by spaces.
+A value object definition can be marked up as having additional configuration. These are simple key/value pairs separated by spaces.
 
-A value object itself can have properties:
+A value object itself can have configuration:
 
 ```
 composite Message (messageType: event) {
@@ -61,7 +61,7 @@ composite Message (messageType: event) {
 }
 ```
 
-The properties of a value object can have properties:
+The properties of a value object can have configuration:
 ```
 composite Starship {
     property: Property (key1: value1 key2: value2)
