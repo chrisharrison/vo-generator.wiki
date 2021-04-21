@@ -43,4 +43,4 @@ vendor/bin/vostubs
 
 The value objects will be created in the `.vo.code` folder and the classes will be available in the `ValueObjects\` namespace.
 
-You can read about how to define your value objects in 
+You can read about how to define your value objects in [VOML](VOML)
