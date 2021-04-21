@@ -38,7 +38,7 @@ composite MaxArea {
 Run
 
 ```
-vendor/bin/vostubs
+vendor/bin/generate
 ```
 
 The value objects will be created in the `.vo.code` folder and the classes will be available in the `ValueObjects\` namespace.
