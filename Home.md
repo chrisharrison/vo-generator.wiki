@@ -1,4 +1,4 @@
 # vo-generator
 
-* [Getting started](Getting_started)
-* [VOML (Value Object Markup Language)](VOML)
+* [[Getting started|Getting-started]]
+* [[VOML (Value Object Markup Language)|VOML]]
