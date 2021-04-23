@@ -39,8 +39,8 @@ public function hook<<methodToHook>>(callable $inner, ...$values);
 
 Note that underscores in method names (e.g. `__construct`) are ignored.
 
-`$inner` is a callable that represents the original method.
-`...$values` are all the original values that are passed to the method.
+* `$inner` is a callable that represents the original method.
+* `...$values` are all the original values that are passed to the method.
 
 For example, to hook into the construct method of a value object of type string:
 
