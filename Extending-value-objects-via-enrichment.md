@@ -4,7 +4,7 @@ Value objects can be enriched with PHP traits.
 
 Create a folder in the root of your project called `enrichments`. You can configure the location of your enrichments folder using a [[configuration file|Configuration]].
 
-Place PHP traits within your enrichments folder. Then use PHP 8 attributes to link them to your value objects. For example, if you had a value object called `MyValueObject` you can enrich is like this:
+Place PHP traits within your enrichments folder. Then use PHP 8 attributes to link them to your value objects. For example, if you had a value object called `MyValueObject` you can enrich it like this:
 
 ```
 <?php
