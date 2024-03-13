@@ -1,4 +1,3 @@
 # vo-generator
 
-* [[Getting started|Getting-started]]
-* [[VOML (Value Object Markup Language)|VOML]]
+Use the links to the right.
